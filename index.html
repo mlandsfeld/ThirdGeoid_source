@@ -489,7 +489,7 @@ li.dropdown {
 
     console.log('fullDiskImg: ', fullDiskImg[0]);
 
-    let currentImage = 0;
+    let currentImage = 1;
 
     let image = document.getElementById("geosta-image");
     image.src= fullDiskImg[currentImage];
@@ -901,7 +901,7 @@ li.dropdown {
 
   <br>
   <br>
-  
+
   <!-- ================== NOAA National Forecasts =================  -->
 
 
@@ -1046,43 +1046,46 @@ li.dropdown {
 
     <div class="center-container">
       <h1 href="https://snippets.chc.ucsb.edu/">Snippet: CHIRPS3-GEFS 10 day Precipitation Forecast</h1>
-      <h2> Click on map to zoom with mouse </h2>
+      <h2> Click on map to zoom and pan </h2>
 
       <!-- EWX Snippet Map -->
-      <!-- script type="text/javascript" src="https://climateservices.chc.ucsb.edu/snippet.js"></script -->
+      <!--  script type="text/javascript" src="https://climateservices.chc.ucsb.edu/snippet.js"></script -->
       <script type="text/javascript" src="https://mlandsfeld.github.io/ThirdGeoid_source/snippet.js"></script>
 
-      <div id="mySnippet"></div>
+      <div style="width:70%" id="mySnippet"></div>
 
-        <script type="text/javascript">
-          new Snippet({
-            ewxUrl: 'https://ewx3.chc.ucsb.edu/ewx',
-            id: 'mySnippet',
-            dataset: 'CHIRPS3GEFS',
-            subDataset: 'chirps3_gefs',
-            region: 'global',
-            periodicity: '1-day',
-            period: 'latest',
-            forecastPeriod: '10day',
-            showDekadControl: true,
-            showYearControl: true,
-            units: 'mm',
-            statistic: 'data',
-            width: 1000,
-            height: 600,
-            zoom: 4.0,
-            center: [38, -100],
-            showGaul20080: true,
-            showGaul20081: true,
-            showGaul20082: false,
-            showKenyaWards: false,
-            scrollWheelZoom: false,
-          });
-        </script>
-
-      </div>
-
+      <script type="text/javascript">
+        new Snippet({
+          ewxUrl: 'https://ewx3.chc.ucsb.edu/ewx',
+          id: 'mySnippet',
+          dataset: 'CHIRPS3GEFS',
+          subDataset: 'chirps3_gefs',
+          region: 'global',
+          periodicity: '1-day',
+          period: 'latest',
+          forecastPeriod: '10day',
+          showDekadControl: true,
+          showYearControl: true,
+          units: 'mm',
+          statistic: 'data',
+          width: 1000,
+          height: 600,
+          zoom: 4.0,
+          center: [38, -100],
+          showGaul20080: true,
+          showGaul20081: true,
+          showGaul20082: false,
+          showKenyaWards: false,
+          scrollWheelZoom: false,
+        });
       </script>
+
+
+      <br>
+      <img src="images/precip_legend_500mm.png" style="width:22%">
+
+    </div>
+
 
 
       <br>
